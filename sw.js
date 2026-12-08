@@ -1,8 +1,8 @@
 // Athena — service worker (PWA). Κρατά την εφαρμογή στη συσκευή ώστε να ανοίγει και χωρίς σύνδεση.
 // Δεν αποθηκεύει ούτε στέλνει δεδομένα: τα δεδομένα μένουν στον browser και στο Athena.xlsx.
 const VERSION = '1.17';
-const CACHE = 'athena-' + VERSION;
-const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-180.png'];
+const CACHE = 'athena-' + VERSION + '-ui-c44f601';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icons/athena.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-180.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))));

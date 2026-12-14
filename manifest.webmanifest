@@ -7,15 +7,15 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f5f3",
-  "theme_color": "#191919",
+  "background_color": "#f4f5f7",
+  "theme_color": "#f4f5f7",
   "categories": [
     "productivity",
     "business"
   ],
   "icons": [
     {
-      "src": "icons/athena.svg",
+      "src": "icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

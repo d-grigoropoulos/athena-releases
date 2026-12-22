@@ -2,9 +2,8 @@
 
 Επαφές, πρόγραμμα και εορτολόγιο σε ένα αρχείο Excel.
 
-- **Εφαρμογή:** https://d-grigoropoulos.github.io/athena-releases/
-- **Χωρίς σύνδεση (Windows):** [Athena.zip](https://d-grigoropoulos.github.io/athena-releases/Athena.zip) → αποσυμπίεση → Athena.cmd
+[Άνοιγμα στο πρόγραμμα περιήγησης](https://d-grigoropoulos.github.io/athena-releases/)
 
-Τα δεδομένα δεν βρίσκονται εδώ· μένουν στη συσκευή και στο Athena.xlsx που επιλέγει ο χρήστης.
+Για Windows χωρίς σύνδεση, αποσυμπιέστε το [Athena.zip](https://d-grigoropoulos.github.io/athena-releases/Athena.zip) και εκτελέστε το `Athena.cmd`.
 
-© Δημήτριος Γρηγορόπουλος · Έκδοση 1.18
+© Δημήτριος Γρηγορόπουλος
